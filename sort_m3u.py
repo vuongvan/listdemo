@@ -7,7 +7,7 @@ import urllib.request
 
 SOURCE = os.environ.get(
     "SOURCE_URL",
-    "https://raw.githubusercontent.com/vietng228/m3u/main/new.m3u",
+    "https://raw.githubusercontent.com/vietng228/m3u/main/test.m3u",
 )
 OUTPUT = os.environ.get("OUTPUT_FILE", "sorted.m3u")
 
