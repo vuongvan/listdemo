@@ -13,7 +13,7 @@ OUTPUT = os.environ.get("OUTPUT_FILE", "sorted.m3u")
 
 # Thứ tự ưu tiên; mỗi nhóm là các tên (đã chuẩn hóa) được coi là cùng một kênh
 PRIORITY = [
-    {"htv2"},
+    {"htv2","htv2hd"},
     {"htv7"},
     {"thvl1", "vinhlong1", "thvinhlong1"},
     {"thvl2", "vinhlong2", "thvinhlong2"},
